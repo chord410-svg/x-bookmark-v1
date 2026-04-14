@@ -1,0 +1,7 @@
+curl 'https://x.com/i/api/graphql/YCrjINs3IPbkSl5FQf_tpA/Bookmarks?variables=%7B%22count%22%3A20%7D&features=%7B%22rweb_video_screen_enabled%22%3Afalse%7D' \
+  -H 'accept: */*' \
+  -H 'authorization: Bearer AAAAAAAAAAAAAAAAAAAAANRILgAAAAAAnNwIzUejRCOuH5E6I8xnZz4puTs%3D1Zv7ttfk8LF81IUq16cHjhLTvJu4FA33AGWWjCpTnA' \
+  -H 'content-type: application/json' \
+  -H 'cookie: auth_token=abc123; ct0=def456' \
+  -H 'x-csrf-token: def456' \
+  -b 'auth_token=abc123; ct0=def456'

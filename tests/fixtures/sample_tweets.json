@@ -1,0 +1,53 @@
+[
+  {
+    "tweet_id": "1001",
+    "rest_id": "1001",
+    "conversation_id": "1001",
+    "created_at": "Mon Apr 06 10:00:00 +0000 2026",
+    "full_text": "這是第一則測試推文，包含連結 https://t.co/abc123",
+    "lang": "zh",
+    "favorite_count": 100,
+    "retweet_count": 20,
+    "reply_count": 5,
+    "quote_count": 3,
+    "bookmark_count": 50,
+    "view_count": 15000,
+    "source": "Twitter Web App",
+    "author_handle": "test_user",
+    "author_name": "Test User"
+  },
+  {
+    "tweet_id": "1002",
+    "rest_id": "1002",
+    "conversation_id": "1002",
+    "created_at": "Mon Apr 06 11:00:00 +0000 2026",
+    "full_text": "Second test tweet about AI and machine learning",
+    "lang": "en",
+    "favorite_count": 500,
+    "retweet_count": 100,
+    "reply_count": 30,
+    "quote_count": 10,
+    "bookmark_count": 200,
+    "view_count": 50000,
+    "source": "Twitter Web App",
+    "author_handle": "another_user",
+    "author_name": "Another User"
+  },
+  {
+    "tweet_id": "1003",
+    "rest_id": "1003",
+    "conversation_id": "1003",
+    "created_at": "Mon Apr 06 12:00:00 +0000 2026",
+    "full_text": "這是一則很長的推文（note tweet），內容超過 280 字。用來測試長推文解析。",
+    "lang": "zh",
+    "favorite_count": 10,
+    "retweet_count": 2,
+    "reply_count": 1,
+    "quote_count": 0,
+    "bookmark_count": 5,
+    "view_count": 3000,
+    "source": "Twitter Web App",
+    "author_handle": "dev_guru",
+    "author_name": "Dev Guru"
+  }
+]

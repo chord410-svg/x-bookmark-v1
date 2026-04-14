@@ -1,0 +1,174 @@
+{
+  "data": {
+    "bookmark_timeline_v2": {
+      "timeline": {
+        "instructions": [
+          {
+            "type": "TimelineAddEntries",
+            "entries": [
+              {
+                "entryId": "tweet-1001",
+                "sortIndex": "1001",
+                "content": {
+                  "entryType": "TimelineTimelineItem",
+                  "__typename": "TimelineTimelineItem",
+                  "itemContent": {
+                    "itemType": "TimelineTweet",
+                    "tweet_results": {
+                      "result": {
+                        "__typename": "Tweet",
+                        "rest_id": "1001",
+                        "core": {
+                          "user_results": {
+                            "result": {
+                              "rest_id": "user_001",
+                              "legacy": {
+                                "screen_name": "test_user",
+                                "name": "Test User"
+                              }
+                            }
+                          }
+                        },
+                        "legacy": {
+                          "id_str": "1001",
+                          "conversation_id_str": "1001",
+                          "full_text": "這是第一則測試推文，包含連結 https://t.co/abc123",
+                          "created_at": "Mon Apr 06 10:00:00 +0000 2026",
+                          "lang": "zh",
+                          "favorite_count": 100,
+                          "retweet_count": 20,
+                          "reply_count": 5,
+                          "quote_count": 3,
+                          "bookmark_count": 50,
+                          "source": "Twitter Web App"
+                        },
+                        "views": {
+                          "count": "15000"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "entryId": "tweet-1002",
+                "sortIndex": "1002",
+                "content": {
+                  "entryType": "TimelineTimelineItem",
+                  "__typename": "TimelineTimelineItem",
+                  "itemContent": {
+                    "itemType": "TimelineTweet",
+                    "tweet_results": {
+                      "result": {
+                        "__typename": "Tweet",
+                        "rest_id": "1002",
+                        "core": {
+                          "user_results": {
+                            "result": {
+                              "rest_id": "user_002",
+                              "legacy": {
+                                "screen_name": "another_user",
+                                "name": "Another User"
+                              }
+                            }
+                          }
+                        },
+                        "legacy": {
+                          "id_str": "1002",
+                          "conversation_id_str": "1002",
+                          "full_text": "Second test tweet about AI and machine learning",
+                          "created_at": "Mon Apr 06 11:00:00 +0000 2026",
+                          "lang": "en",
+                          "favorite_count": 500,
+                          "retweet_count": 100,
+                          "reply_count": 30,
+                          "quote_count": 10,
+                          "bookmark_count": 200,
+                          "source": "Twitter Web App"
+                        },
+                        "views": {
+                          "count": "50000"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "entryId": "tweet-1003",
+                "sortIndex": "1003",
+                "content": {
+                  "entryType": "TimelineTimelineItem",
+                  "__typename": "TimelineTimelineItem",
+                  "itemContent": {
+                    "itemType": "TimelineTweet",
+                    "tweet_results": {
+                      "result": {
+                        "__typename": "Tweet",
+                        "rest_id": "1003",
+                        "core": {
+                          "user_results": {
+                            "result": {
+                              "rest_id": "user_003",
+                              "legacy": {
+                                "screen_name": "dev_guru",
+                                "name": "Dev Guru"
+                              }
+                            }
+                          }
+                        },
+                        "note_tweet": {
+                          "note_tweet_results": {
+                            "result": {
+                              "text": "這是一則很長的推文（note tweet），內容超過 280 字。用來測試長推文解析。"
+                            }
+                          }
+                        },
+                        "legacy": {
+                          "id_str": "1003",
+                          "conversation_id_str": "1003",
+                          "full_text": "這是一則很長的推文…",
+                          "created_at": "Mon Apr 06 12:00:00 +0000 2026",
+                          "lang": "zh",
+                          "favorite_count": 10,
+                          "retweet_count": 2,
+                          "reply_count": 1,
+                          "quote_count": 0,
+                          "bookmark_count": 5,
+                          "source": "Twitter Web App"
+                        },
+                        "views": {
+                          "count": "3000"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "entryId": "cursor-bottom-0",
+                "sortIndex": "0",
+                "content": {
+                  "entryType": "TimelineTimelineCursor",
+                  "__typename": "TimelineTimelineCursor",
+                  "value": "DAACCgACGdy0nYCqtwkKAAMZ3Kx2gKexCQgABAAAA",
+                  "cursorType": "Bottom"
+                }
+              },
+              {
+                "entryId": "cursor-top-0",
+                "sortIndex": "9999",
+                "content": {
+                  "entryType": "TimelineTimelineCursor",
+                  "__typename": "TimelineTimelineCursor",
+                  "value": "DAABCgABGdy0nYCqtwk",
+                  "cursorType": "Top"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+.DS_Store
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# Local runtime state
+data/bookmarks.db
+data/bookmarks.db-shm
+data/bookmarks.db-wal
+data/bookmarks.db-journal
+logs/*.log
+logs/*.md
+shared/.pending_*
+shared/acks/
+shared/watcher.log
+shared/watcher.exit.log
+shared/watcher.heartbeat
+shared/watcher.main-tick
+shared/watcher.pid
+trace/*.jsonl
+
+# Future local task history
+archive/CARD-*.md
+cards/CARD-*.md
